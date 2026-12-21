@@ -9,4 +9,6 @@ npm run build
 npm run preview
 ```
 
-배포할 때는 `dist/`를 정적 호스팅에 올리면 됩니다. `/hanjang/` 경로에서 이력서 작성 페이지가 열립니다.
+공개 주소: https://sonsucheol.github.io/portfolio/
+
+배포본은 `gh-pages` 브랜치에 올라가고, GitHub Pages가 그 파일을 제공합니다. `/hanjang/`에서 이력서 작성 페이지가 열립니다.
