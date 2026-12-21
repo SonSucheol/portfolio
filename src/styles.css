@@ -1,0 +1,145 @@
+:root {
+  color: #1c1915;
+  background: #f6f3ee;
+  font-family: "Apple SD Gothic Neo", "Pretendard", sans-serif;
+  line-height: 1.55;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+a {
+  color: #0f6f78;
+}
+
+.page {
+  width: min(980px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 40px 0 64px;
+}
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  gap: 28px;
+  align-items: flex-start;
+  margin-bottom: 40px;
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  color: #0f6f78;
+  font-weight: 700;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+
+h1 {
+  margin-bottom: 6px;
+  font-size: 40px;
+}
+
+.role {
+  margin-bottom: 14px;
+  font-weight: 700;
+}
+
+.summary {
+  max-width: 42rem;
+}
+
+.photo {
+  width: 132px;
+  height: 176px;
+  object-fit: cover;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.actions,
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  padding: 10px 14px;
+  border-radius: 999px;
+  background: #0f6f78;
+  color: #fff;
+  text-decoration: none;
+}
+
+.button.ghost {
+  background: #fff;
+  color: #0f6f78;
+  border: 1px solid #c9dcde;
+}
+
+.projects {
+  display: grid;
+  gap: 16px;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #e6e0d6;
+  border-radius: 16px;
+  padding: 20px;
+}
+
+.card-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: baseline;
+}
+
+.card-head span,
+.stack {
+  color: #5c564e;
+}
+
+.problem {
+  font-weight: 700;
+}
+
+.split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-top: 36px;
+}
+
+footer {
+  margin-top: 36px;
+}
+
+@media (max-width: 720px) {
+  .hero,
+  .split,
+  .card-head {
+    display: block;
+  }
+
+  .photo {
+    margin-top: 18px;
+  }
+
+  h1 {
+    font-size: 32px;
+  }
+}
