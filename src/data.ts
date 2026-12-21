@@ -6,7 +6,7 @@ export const profile = {
   email: "was1226@naver.com",
   github: "https://github.com/SonSucheol",
   summary:
-    "신입 프론트엔드 개발자입니다. 오목 게임에서 로컬·AI·온라인이 같은 규칙을 쓰게 하고, 온라인 무르기는 상대가 동의한 뒤에만 반영했습니다. Next.js와 React로 이력서 편집과 게임 정보 화면도 만들었습니다.",
+    "신입 프론트엔드 개발자입니다. 오목 게임에서 로컬·AI·온라인이 같은 규칙을 쓰게 하고, 온라인 무르기는 상대가 동의한 뒤에만 반영했습니다. React로 이력서 편집 화면도 만들었습니다.",
 };
 
 export const projects = [
@@ -37,19 +37,6 @@ export const projects = [
     links: [{ label: "바로 써보기", href: "hanjang/" }],
   },
   {
-    name: "아크 노트",
-    period: "2026.11",
-    stack: "Next.js, React, TypeScript, Tailwind CSS",
-    problem: "입문자가 캐릭터, 재료, 편성을 여러 화면에서 찾아야 했습니다.",
-    work: [
-      "니케 191명 목록과 계산·덱 화면을 한 사이트에 모았습니다.",
-      "스킬 매뉴얼과 1–200레벨 비용, 전초기지 생산량은 공개된 수치만 계산에 넣었습니다.",
-      "버스트 단계와 전투 자리로 덱을 짜고, 스페셜 아레나 공격·수비 편성을 기록합니다.",
-      "확인되지 않은 추천은 초안으로 표시하고, 보유 체크는 브라우저에 둡니다.",
-    ],
-    links: [],
-  },
-  {
     name: "맥북 배터리 제어",
     period: "2026.10–2026.11",
     stack: "Objective-C, Cocoa, PowerUI, ServiceManagement",
@@ -78,6 +65,6 @@ export const projects = [
 ];
 
 export const skills = {
-  web: ["TypeScript", "JavaScript", "Next.js", "React", "Vite", "Tailwind CSS", "Socket.IO"],
+  web: ["TypeScript", "JavaScript", "Next.js", "React", "Vite", "Socket.IO"],
   other: ["Swift", "Objective-C", "Cocoa", "AppKit", "SwiftUI", "Accessibility API", "Git", "GitHub", "Vitest", "Python"],
 };
